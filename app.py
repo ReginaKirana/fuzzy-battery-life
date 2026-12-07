@@ -83,8 +83,11 @@ CSS = """
 html, body, .stApp, [data-testid="stSidebar"] { font-family: 'Inter', system-ui, sans-serif; }
 .stApp { background: #F3F5F8; }
 header[data-testid="stHeader"] { background: transparent; }
-[data-testid="stToolbar"], [data-testid="stDecoration"], [data-testid="stStatusWidget"],
-#MainMenu, footer { display: none !important; }
+[data-testid="stToolbarActions"], [data-testid="stMainMenu"], [data-testid="stAppDeployButton"],
+[data-testid="stDecoration"], [data-testid="stStatusWidget"], #MainMenu, footer { display: none !important; }
+[data-testid="stExpandSidebarButton"] { display: flex !important; visibility: visible !important; }
+[data-testid="stExpandSidebarButton"] button, button[data-testid="stExpandSidebarButton"] { background: #FFFFFF;
+  border: 1px solid rgba(100,116,139,0.25); border-radius: 10px; color: #1A2230; }
 .block-container { padding-top: 1.6rem; padding-bottom: 3rem; max-width: 1280px; }
 h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif !important; letter-spacing: -0.01em; color: #1A2230; }
 
